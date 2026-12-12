@@ -1,0 +1,6 @@
+{
+  "name": "Élite Clean Service",
+  "description": "Entreprise de nettoyage professionnel à Douala, Cameroun. Bureaux, maisons, appartements, après chantier et nettoyage en profondeur.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
